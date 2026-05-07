@@ -1,0 +1,6 @@
+# Local Overrides
+
+Personal preferences and overrides that don't get shared via git.
+Add anything here that's specific to your local setup.
+
+Copy this file to `CLAUDE.local.md` and customise. The `.local.md` version is gitignored.

@@ -1,0 +1,32 @@
+# About Me
+
+<!--
+The agent reads this file to understand who you are and how you work.
+Copy this file to `me.md` and fill in your details.
+The agent uses this to personalise its tone, prioritise tasks the way
+you would, and avoid asking questions it could have inferred.
+-->
+
+**Name:** Your Name
+**Role:** Your Role (e.g. Owner, GM, Operations Manager)
+**Timezone:** Your Timezone (e.g. CET, EST, GMT)
+**Location:** City, Country
+
+## What I Do
+
+A short paragraph about your role at the hotel: how many rooms, what kind of property, whether this is your full-time work or one of several things you do, anything else that affects how the agent should approach tasks.
+
+## #1 Priority
+
+The single most important thing you want the assistant to optimise for. Examples:
+- "Hit my profit target this year while keeping my time investment minimal."
+- "Push ADR up 15% for the high season."
+- "Free me from email so I can focus on guest experience."
+
+## Working Style
+
+A few bullets on how you like to work. Examples:
+- First-principles thinker. Data-driven decisions.
+- Efficiency above all — automate everything possible.
+- Direct, no fluff. Bullet points and tables, not long paragraphs.
+- Use AI tools heavily for back-office work.

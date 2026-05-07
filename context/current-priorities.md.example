@@ -1,0 +1,25 @@
+# Current Priorities
+
+<!--
+This is the single most-read file in your context folder.
+Update it whenever your focus shifts. The agent uses it every time
+it builds a morning briefing or decides what to surface.
+Copy this file to `current-priorities.md` and fill it in.
+-->
+
+*Last updated: YYYY-MM-DD*
+
+## Urgent
+
+1. **<Headline of the most pressing thing>** — one or two sentences of context. Specific dates, numbers, decisions pending. Link to a project doc if there is one.
+2. **<Second most pressing thing>** — same shape.
+
+## Important
+
+3. **<Important but not urgent>** — onboarding a new staff member, fixing analytics, launching a new offering, etc.
+4. **<Another important item>** — ...
+
+## Ongoing
+
+5. **<Standing priority>** — automation, SOP-building, property upgrades, etc.
+6. **<Annual goal>** — the headline target you want kept top-of-mind in every briefing.

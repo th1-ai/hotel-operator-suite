@@ -1,0 +1,51 @@
+# Your Hotel Name — Business Overview
+
+<!--
+The agent reads this file to understand the business: how revenue is
+generated, what the property looks like, and what tools are connected.
+Copy this file to `work.md` and fill it in.
+-->
+
+## Revenue Streams
+
+| Stream | Annual Revenue | Status |
+|--------|---------------|--------|
+| Room bookings (X rooms) | €... | Active — managed via PMS |
+| Whole-property rental | €... | Active / Paused / Planned |
+| Events / retreats | €... | Active / Planned |
+| Other (F&B, parking, transfers) | €... | ... |
+
+**Total target this year:** €... (revenue or profit, whichever you optimise for)
+
+## Positioning
+
+- A few bullets on what makes this property distinctive
+- Star rating / category
+- Number of rooms / suites / villa option
+- Location and what's special about it
+- Any unique amenities (spa, pool, cinema room, garden, restaurant)
+
+## Pricing Snapshot
+
+- Rack rate range per room category
+- Typical ADR / occupancy
+- Any pricing experiments in progress
+
+## Tools & Systems
+
+| Tool | Purpose |
+|------|---------|
+| PMS (e.g. Cloudbeds) | Centralised bookings, channel manager |
+| Google Workspace | Email, Sheets (finance tracking), Docs, Drive |
+| Claude Code | AI automation of admin/back-office |
+| Database (e.g. Supabase) | Optional — availability mirror, webhook event store |
+| Notion / project tool | Task management |
+| WhatsApp | Team communication |
+
+## Integrations Already Set Up
+
+List the integrations that are wired up so the agent doesn't try to set them up again:
+- PMS API + webhooks connected to Claude Code
+- Google Workspace CLI connected
+- Database CLI connected
+- ...

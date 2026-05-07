@@ -1,0 +1,39 @@
+# Team
+
+<!--
+The agent reads this file to know who the staff and contractors are,
+how to communicate with them, and what each person handles.
+Copy this file to `team.md` and fill it in.
+-->
+
+## Structure
+
+A sentence or two about how the team scales (e.g. high season vs low season,
+permanent vs seasonal, core team plus contractors).
+
+## Core Staff
+
+| Name | Role | Status | Notes |
+|------|------|--------|-------|
+| <Staff> | Rooms & breakfast, check-outs | Active | ... |
+| <Staff> | Maintenance / garden | Active | ... |
+
+## Contractors (as needed)
+
+| Name | Role | Notes |
+|------|------|-------|
+| <Contractor> | Cleaner | Paid hourly, helps with changeovers |
+| <Contractor> | Gardener | External contractor |
+
+## Communication
+
+- **Primary:** WhatsApp / Email / Slack — choose what your team uses
+- **Secondary:** ...
+
+## Pain Points
+
+A few bullets on where the team currently struggles, so the agent knows
+where automation will have the most impact. Examples:
+- Daily task lists are sent manually
+- Not enough SOPs for handover situations
+- Need scripts for check-ins and check-outs

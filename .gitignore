@@ -1,0 +1,45 @@
+# Environment and secrets
+.env
+.env.local
+credentials.json
+token.json
+client_secret*.json
+*.pem
+*.key
+
+# Local overrides (Claude Code)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Per-agent memory (may contain real guest data — operator should opt-in to commit)
+.claude/agent-memory/*/
+!.claude/agent-memory/*/example-*.md
+!.claude/agent-memory/*/MEMORY.md
+
+# Filled-in context (operators copy *.example -> *.md and may not want to commit)
+context/*.md
+!context/*.md.example
+
+# Temporary files
+.tmp/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
